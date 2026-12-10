@@ -74,6 +74,9 @@ classDiagram
     }
 
     Produto <|-- ProdutoFisico : Herança (é um)
+    Produto <|-- ProdutoDigital : Herança (é um)
+    Pedido "1" *-- "1" Cliente : Composição (tem um)
+    Pedido "1" o-- "*" Produto : Composição (tem vários)
 
 ```
 
@@ -139,8 +142,5 @@ Curso Completo de Python         | Base: R$  200.00 | Final: R$  180.00
 [BLOQUEADO COM SUCESSO] Produto digital com tamanho negativo -> O tamanho do arquivo deve ser maior que 0 MB.
 [BLOQUEADO COM SUCESSO] Pedido com cliente inválido -> O cliente associado deve ser uma instância válida de Cliente.
 [BLOQUEADO COM SUCESSO] Alteração de preço negativo via setter -> O preço base deve ser maior que zero.
-```
 
-    Produto <|-- ProdutoDigital : Herança (é um)
-    Pedido "1" *-- "1" Cliente : Composição (tem um)
-    Pedido "1" o-- "*" Produto : Composição (tem vários)
+```
